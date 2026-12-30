@@ -1,0 +1,7 @@
+2026-12-30 15:09	build #3	alma	ami-0200ea58c331ac08c	openfire=5.1.2 java=jdk-17.0.21.1+2
+2026-12-30 15:09	build #3	debian	ami-04920f2ba08ab050f	openfire=5.1.2 java=jdk-17.0.21.1+2
+2026-12-30 15:09	build #3	fedora	ami-0745a37a750da4daa	openfire=5.1.2 java=jdk-17.0.21.1+2
+2026-12-30 15:09	build #3	rhel	ami-08f44974cc1b3dd80	openfire=5.1.2 java=jdk-17.0.21.1+2
+2026-12-30 15:09	build #3	rocky	ami-0bf0783aaf5b3d238	openfire=5.1.2 java=jdk-17.0.21.1+2
+2026-12-30 15:09	build #3	suse	ami-045741c54a81cfd3c	openfire=5.1.2 java=jdk-17.0.21.1+2
+2026-12-30 15:09	build #3	ubuntu	ami-01714be1d0c4611c9	openfire=5.1.2 java=jdk-17.0.21.1+2
