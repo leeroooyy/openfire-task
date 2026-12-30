@@ -7,6 +7,7 @@ fi
 
 rm -f /opt/openfire/conf/openfire.xml
 chown -R openfire:openfire /opt/openfire
+chmod 0755 /opt/openfire/bin/openfire.sh
 chmod 0750 /opt/openfire/conf
 
 cat > /etc/systemd/system/openfire.service <<'UNIT'
